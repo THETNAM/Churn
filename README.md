@@ -28,3 +28,11 @@ Les objectifs de ce projet reposent sur:
         - seanborn
         - matplotlib
         - sklearn 
+  
+  ---------------------------------------------------------------------------
+  10-sept-2025
+
+  Update:
+  
+      Entrainement du modele avec un reseau de neuronnes artificiels avec tensorflow et keras.
+      observations: performance meilleur sur la precision , le recall et le score f1 de la classe 1 ! accuracy reste legerement moins eleve qu'avec la regression logistique
